@@ -1,6 +1,6 @@
 **This article is under construction. Users please do not read it.**
 
-If you want to make changes or report problems, there are three options:
+If you find problems (and want to make changes), there are three options:
 
 - Option 1: as a member of ‘MonomerLibrary’ organisation
   - Tell us your github account
@@ -17,7 +17,7 @@ If you want to make changes or report problems, there are three options:
 3. Put the file into a right location (Don’t use [Windows-reserved file names](https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file#naming-conventions)!)
 4. Add to comp_list in list/mon_lib_list.cif
 
-Example: #12
+Example: [#12](../../pull/12)
 
 ## How to add a new link/modification
 1. Create a link description using Acedrg, with the latest monomer library (important!)
@@ -26,6 +26,8 @@ Example: #12
    - Keep link id and mod id within 8 letters (for now)
 4. Please write the Acedrg link instruction and example PDB codes in a description of the PR
 
+Example: [#3](../../pull/3)
+
 We are planning to change the mechanism to make link updating automatic
 
 ## How to update a monomer
@@ -33,3 +35,5 @@ We are planning to change the mechanism to make link updating automatic
 2. Replace the file in the library
 3. If any modification or link related to the monomer exists in list/mon_lib_list.cif, they may also need to be updated!
    - Otherwise they may become inconsistent with the updated monomer description
+
+Example: [#20](../../pull/20)
