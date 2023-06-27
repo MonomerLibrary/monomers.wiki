@@ -7,7 +7,7 @@ If you find problems (and want to make changes), there are three options:
   - Clone the repository, create a branch (from the latest master!), commit, push, and then make a PR
   - Members can “fix” your PR
 - Option 2: as an external contributor
-  - Fork the repository, and the rest is the same
+  - Fork the repository, and the rest is the same (but push to your forked repository, and make a PR from it)
   - Members cannot fix your PR - you need to do it if it’s asked
 - Option 3: [create an issue](https://github.com/MonomerLibrary/monomers/issues)
 
