@@ -16,6 +16,8 @@
 3. Put the file into a right location (Don’t use [Windows-reserved file names](https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file#naming-conventions)!)
 4. Add to comp_list in list/mon_lib_list.cif
 
+Example: #12
+
 ## How to add a new link/modification
 1. Create a link description using Acedrg, with the latest monomer library (important!)
 2. Add descriptions to list/mon\_lib\_list.cif (link\_list, mod\_list, and add your link\_* and mod\_*)
