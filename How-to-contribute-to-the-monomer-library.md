@@ -19,7 +19,7 @@ The master branch is protected, so any change is only possible via pull request 
 3. Put the file into a right location (Don’t use [Windows-reserved file names](https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file#naming-conventions)!)
 4. Add to comp_list in list/mon_lib_list.cif
 
-Example: [#12](../../pull/12)
+Example: [#12](../pull/12)
 
 ## How to add a new link/modification
 1. Create a link description using Acedrg, with the latest monomer library (important!)
@@ -30,7 +30,7 @@ Example: [#12](../../pull/12)
 2. Add descriptions to list/mon\_lib\_list.cif (link\_list, mod\_list, and add your link\_* and mod\_* blocks)
 4. Please write the Acedrg link instruction and example PDB codes in a description of the PR
 
-Example: [#3](../../pull/3)
+Example: [#3](../pull/3)
 
 We are planning to change the mechanism to make link updating automatic
 
@@ -41,4 +41,4 @@ We are planning to change the mechanism to make link updating automatic
 3. If any modification or link related to the monomer exists in list/mon_lib_list.cif, they may also need to be updated!
    - Otherwise they may become inconsistent with the updated monomer description
 
-Example: [#20](../../pull/20)
+Example: [#20](../pull/20)
