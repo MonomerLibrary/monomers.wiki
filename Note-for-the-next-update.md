@@ -1,0 +1,1 @@
+* The latest Acedrg (277) wrongly assigns sp2 to NAX of ZK1
