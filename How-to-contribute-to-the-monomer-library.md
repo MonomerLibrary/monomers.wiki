@@ -1,5 +1,3 @@
-**This article is under construction. Users please do not read it.**
-
 If you find problems (and want to make changes), there are three options:
 
 - Option 1: as a member of the repository
