@@ -7,4 +7,4 @@ See also [issues](../issues).
 * ideal chi* angles in peptides may be inappropriate (at least for MET)
 * chi should be used for nonstandard amino acids including MSE
 * torsion angle default sigma for sp2_sp2 may be too large (particularly chi5 of ARG)
-* Will be effective soon: https://github.com/wwPDB/backbone-extension
+* Will be effective soon (October 2023): https://github.com/wwPDB/backbone-extension
