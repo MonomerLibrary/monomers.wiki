@@ -7,4 +7,4 @@ See also [issues](../issues).
 * chi* torsion names should be used for nonstandard amino acids including MSE
 * torsion angle default sigma for sp2_sp2 may be too large (particularly chi5 of ARG)
 * need information about deuterium containing monomers that were deleted #6 (monomer aliases?)
-* peptide should define C-CA-N-H torsion, but some use different atoms instead of C, which will cause distorted H geometry (when linked)
+* peptide should define C-CA-N-H torsion, but some use different atoms instead of C (e.g. BP5), which will cause distorted H geometry (when linked)
