@@ -139,3 +139,16 @@ The following is the list of corrections we made so far
 | ZQ2 | Metal-metal | 
 | ZWH | Metal-metal | 
 | ZXE | Metal-metal | 
+
+## Links
+
+CYS-HEMB:
+```
+LINK: RES-NAME-1 CYS ATOM-NAME-1 SG RES-NAME-2 HEM ATOM-NAME-2 CAB CHANGE BOND CAB CBB SINGLE 2 FILE-2 ../HEM_mc_refined_updated.cif
+```
+CYS-HEMC:
+```
+LINK: RES-NAME-1 CYS ATOM-NAME-1 SG RES-NAME-2 HEM ATOM-NAME-2 CAC CHANGE BOND CAC CBC SINGLE 2 FILE-2 ../HEM_mc_refined_updated.cif
+```
+H31 should be renamed to H32.
+
