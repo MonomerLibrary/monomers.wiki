@@ -110,6 +110,7 @@ The following is the list of corrections we made so far
 | R1N | Half sandwich, bond orders, charge | 
 | R2I | Metal-metal | 
 | REI | C-O triple bond should be double | 
+| REJ | C-O triple bond should be double | 
 | REP | C-O triple bond should be double | 
 | REQ | C-O triple bond should be double | 
 | RMD | Half sandwich, bond orders, charge | 
@@ -125,6 +126,7 @@ The following is the list of corrections we made so far
 | TPT | CL1 removed to make it consistent with the PDB | 
 | TZ6 | Metal-metal | 
 | UWE | C-O triple bond should be double | 
+| V7F | Add H atoms on N02 and N04 | 
 | VER | O in the larger ring of the porphyrin should have single bonds | 
 | VHR | C-O triple bond should be double | 
 | VKZ | Half sandwich, bond orders | 
@@ -138,6 +140,7 @@ The following is the list of corrections we made so far
 | ZKG | double bond for P-O bond | 
 | ZQ2 | Metal-metal | 
 | ZWH | Metal-metal | 
+| ZWO | Metal-metal | 
 | ZXE | Metal-metal | 
 
 ## Links
