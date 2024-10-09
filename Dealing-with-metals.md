@@ -12,7 +12,7 @@ However, in many cases CCD's cif files need corrections. Major correction types 
 2. C-O triple bonds were replaced with double bonds
 3. Metal-metal bonds were removed
 4. Some haem like structures have been corrected. They may need to be dealt with again.
-5. In many metal containing ligands there are some atoms as place holders. They are replaced with protein atoms within the molecule. We changed only some of them. Perhaps for all of them we should remove place holders.
+5. In many metal containing components there are some atoms as place holders. They are replaced with protein atoms within the molecule. We changed only some of them. Perhaps for all of them we should remove place holders.
 
 The following is the list of corrections we made so far
 
