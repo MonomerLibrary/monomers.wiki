@@ -1,4 +1,4 @@
-If you already have CCP4, in most cases you do not have to separately install the monomer library. You can find it in the `$CLIBD_MON` environment variable. Please just make sure to use the latest update of CCP4.
+If you have a recent version of CCP4, you typically do not need to install the monomer library separately. It's included within the CCP4 installation and accessible through the `$CLIBD_MON` environment variable. Please ensure you are using the latest version of CCP4.
 
 ## Installation
 To install the monomer library separately, follow these steps:
@@ -12,15 +12,15 @@ step 2. Set the `$CLIBD_MON` environment variable to the path of the monomer lib
 ```sh
 export CLIBD_MON=/where-you-installed/monomers/
 ```
-Don't forget the trailing slash as some programs require it. You could write it in ~/.bashrc or whatever.
+Don't forget the trailing slash as some programs require it. You can add this line to your shell configuration file (e.g., ~/.bashrc). Remember to source the file after making changes for the changes to take effect (instructions for sourcing vary depending on your shell).
 
 step 3. Check the installation by running the following command:
 ```sh
 ls $CLIBD_MON/list/mon_lib_list.cif
 ```
-This should show the path of the monomer library.
+This should show the path to the monomer library.
 
-**Note**: some programs may override `$CLIBD_MON` inside the setup or startup script, particularly if the program has its own copy of the monomer library.
+**Note**: Some CCP4 programs might override the `$CLIBD_MON` environment variable within their setup scripts, especially if they have their own copy of the monomer library.
 
 ## Updating
 ```sh
