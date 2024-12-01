@@ -143,6 +143,27 @@ The following is the list of corrections we made so far
 | ZWO | Metal-metal | 
 | ZXE | Metal-metal | 
 
+## Fixing HEC
+
+HEC would never exist as an isolated ligand, but should always be linked to CYS residues. We put HEC as a copy of HEM, but some hydrogen atom names need to be changed.
+
+```sh
+sed -e "
+s/\<HMA\>/HMA1/g; s/\<HMAA\>/HMA2/g; s/\<HMAB\>/HMA3/g;
+s/\<HAAA\>/HAA1/g; s/\<HAA\>/HAA2/g;
+s/\<HBAA\>/HBA1/g; s/\<HBA\>/HBA2/g;
+s/\<HMB\>/HMB1/g; s/\<HMBA\>/HMB2/g; s/\<HMBB\>/HMB3/g; 
+s/\<HBB\>/HBB1/g; s/\<HBBA\>/HBB2/g; 
+s/\<HMC\>/HMC1/g; s/\<HMCA\>/HMC2/g; s/\<HMCB\>/HMC3/g; 
+s/\<HBC\>/HBC1/g; s/\<HBCA\>/HBC2/g;
+s/\<HMD\>/HMD1/g; s/\<HMDA\>/HMD2/g; s/\<HMDB\>/HMD3/g; 
+s/\<HADA\>/HAD1/g; s/\<HAD\>/HAD2/g;
+s/\<HBDA\>/HBD1/g; s/\<HBD\>/HBD2/g;
+" monomers/h/HEC.cif > HEC_fixed.cif
+```
+
+CYS-HEMB/CYS-HEMC could be copied for HEC, but new hydrogen atom names should be HBB3 and HBC3.
+
 ## Links
 
 CYS-HEMB:
