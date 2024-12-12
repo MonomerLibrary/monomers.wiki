@@ -145,24 +145,7 @@ The following is the list of corrections we made so far
 
 ## Fixing HEC
 
-HEC would never exist as an isolated ligand, but should always be linked to CYS residues. We put HEC as a copy of HEM, but some hydrogen atom names need to be changed.
-
-```sh
-sed -e "
-s/\<HMA\>/HMA1/g; s/\<HMAA\>/HMA2/g; s/\<HMAB\>/HMA3/g;
-s/\<HAAA\>/HAA1/g; s/\<HAA\>/HAA2/g;
-s/\<HBAA\>/HBA1/g; s/\<HBA\>/HBA2/g;
-s/\<HMB\>/HMB1/g; s/\<HMBA\>/HMB2/g; s/\<HMBB\>/HMB3/g; 
-s/\<HBB\>/HBB1/g; s/\<HBBA\>/HBB2/g; 
-s/\<HMC\>/HMC1/g; s/\<HMCA\>/HMC2/g; s/\<HMCB\>/HMC3/g; 
-s/\<HBC\>/HBC1/g; s/\<HBCA\>/HBC2/g;
-s/\<HMD\>/HMD1/g; s/\<HMDA\>/HMD2/g; s/\<HMDB\>/HMD3/g; 
-s/\<HADA\>/HAD1/g; s/\<HAD\>/HAD2/g;
-s/\<HBDA\>/HBD1/g; s/\<HBD\>/HBD2/g;
-" monomers/h/HEC.cif > HEC_fixed.cif
-```
-
-CYS-HEMB/CYS-HEMC could be copied for HEC, but new hydrogen atom names should be HBB3 and HBC3.
+HEC would never exist as an isolated ligand, but should always be linked to CYS residues. We fixed HEC bonding pattern and used charge -1 trick for CAC and CAB atoms. See https://github.com/MonomerLibrary/monomers/pull/60.
 
 ## Links
 
@@ -176,3 +159,11 @@ LINK: RES-NAME-1 CYS ATOM-NAME-1 SG RES-NAME-2 HEM ATOM-NAME-2 CAC CHANGE BOND C
 ```
 H31 should be renamed to H32.
 
+HEC-CYS1:
+```
+LINK: RES-NAME-1 CYS ATOM-NAME-1 SG RES-NAME-2 HEC ATOM-NAME-2 CAC CHANGE CHARGE 2 CAC 0 FILE-2 ../AcedrgOut.cif
+```
+HEC-CYS2:
+```
+LINK: RES-NAME-1 CYS ATOM-NAME-1 SG RES-NAME-2 HEC ATOM-NAME-2 CAB CHANGE CHARGE 2 CAB 0 FILE-2 ../AcedrgOut.cif
+```
