@@ -71,7 +71,7 @@ The following is the list of corrections we made so far
 | HC0 | Metal-metal | 
 | HC1 | Metal-metal | 
 | HCO | Bond orders on pyrrole | 
-| HEC | problematic when linking. We use HEM as HEC |
+| HEC | wrong chemistry. HEM should be used |
 | HDD | Bond orders on pyrrole | 
 | HDE | Bond orders on pyrrole | 
 | HE5 | Bond orders on pyrrole | 
