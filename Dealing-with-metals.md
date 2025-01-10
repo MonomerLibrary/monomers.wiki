@@ -167,3 +167,15 @@ HEC-CYS2:
 ```
 LINK: RES-NAME-1 CYS ATOM-NAME-1 SG RES-NAME-2 HEC ATOM-NAME-2 CAB CHANGE CHARGE 2 CAB 0 FILE-2 ../AcedrgOut.cif
 ```
+
+## Typical interatomic distances
+The typical distances between metal sites and surrounding atoms are provided in the file [metals.json](https://github.com/MonomerLibrary/monomers/blob/master/metals.json). The data is organized by metal element, element of its interaction partner, and the metal's coordination number.
+
+For instance, typical distance for iron-sulphur interaction, relevant for the Fe-S clusters, can be explored. We can select the section for "Fe" and its subsection "S" to find out 7 possible coordination numbers, denoted as "coord": 3, 4, 5, 6, 7, 8 and 11. For each coordination number, the following information is provided:
+* Median interatomic distance and its absolute deviation.
+* Mean interatomic distance and its standard deviation.
+* Number of reference structures where such coordination was observed, denoted as "count". In this example, note that the coordination numbers 7 and 11 are extremely rare, with only one reference structure for each, thus, the reported values for these coordination numbers may be misleading.
+
+Let's focus on coordination number 6 which is the most common (752 reference structures). There are two entries under the subsection "modes", indicating that two options for a typical interatomic distance, as multiple coordination classes are possible for the same coordination number. The "weight" of each mode refers to the ratio of reference structures with a particular mode. Thus, the ideal Fe-S interatomic distances, when considering iron with a coordination number of 6, are (2.29 ± 0.05) Å and (2.51 ± 0.08) Å as identified in 71.6 % and 28.4 % of the 752 reference structures, respectively.
+
+_Note: The records in the file metals.json are updated in time and could slightly change from January 2025, when this text was written._
