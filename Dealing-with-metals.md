@@ -47,7 +47,7 @@ The following is the list of corrections we made so far
 | CZL | Wrong H atoms on S and metal-metal bonds should be removed | 
 | D3I | metal-metal | 
 | D5A | metal-metal | 
-| DW1 | C-O triple bond should be double | 
+| DW1 | C-O triple bond should be double. RU to C12/C13/C14/C16/C17 bonds are needed | 
 | DW2 | C-O triple bond should be double | 
 | DWC | Half sandwich, bond orders and charge | 
 | E52 | Half sandwich, charge | 
