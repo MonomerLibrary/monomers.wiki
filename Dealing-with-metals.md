@@ -33,6 +33,7 @@ The following is the list of corrections we made so far
 | 8TH | Half sandwich, bond orders and charge | 
 | 9Q8 | C-O triple bond should be double | 
 | 9SQ | C-O triple bond should be double | 
+| 9UX | delete hydrogen |
 | AG1 | C-O triple bond should be double | 
 | B13 | Problem in pyrroles | 
 | B1R | Sandwich, missing H atoms and charge on rings | 
@@ -96,6 +97,7 @@ The following is the list of corrections we made so far
 | LSI | Sandwich, metal ring bonds, H atoms and charge | 
 | ME3 | Half sandwich, bond orders, charge | 
 | MHX | C-O triple bond should be double | 
+| N7H | Fix nitro group |
 | NFR | Metal-metal | 
 | NFU | Metal-metal | 
 | NFV | C-O triple bond should be double | 
