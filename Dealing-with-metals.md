@@ -103,6 +103,7 @@ The following is the list of corrections we made so far
 | NFV | C-O triple bond should be double | 
 | NOF | Half sandwich, bond orders, charge | 
 | NT3 | N-O triple bond should be double | 
+| O1N | Half sandwich, H atoms, bond orders, charge | 
 | ORS | Half sandwich, bond orders, charge | 
 | OS1 | C-O triple bond should be double | 
 | OSV | C-S bond changed from triple to single, N-C bond from single to triple | 
