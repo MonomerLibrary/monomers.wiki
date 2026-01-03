@@ -6,6 +6,6 @@ See also [issues](../issues).
 * torsion angle default sigma for sp2_sp2 may be too large (particularly chi5 of ARG)
 * need information about deuterium containing monomers that were deleted #6 (monomer aliases?)
 * peptide should define C-CA-N-H torsion, but some use different atoms instead of C (e.g. BP5), which will cause distorted H geometry (when linked)
-* radical and H related issues, e.g. DKE/GXB/RFQ/NO/XX2 (not handled in #50)
+* radical and H related issues, e.g. DKE/RFQ/NO/XX2 (not handled in #50)
 * carboranes
 * acedrg cannot handle 202 2FK 
